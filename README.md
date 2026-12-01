@@ -7,7 +7,7 @@
 - `General/Foundation/色彩.md`
 - `General/Foundation/圆角.md`
 - `General/Foundation/字体.md`（字号系统）
-- `Component pattern/导航类/navigation bar.md`
-- `Component pattern/操作类/fliter.md`
+- `component/导航类/navigation bar.md`
+- `component/操作类/fliter.md`
 
 其余节点是空文件夹，用 `.gitkeep` 占位。
