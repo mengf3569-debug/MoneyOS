@@ -4,9 +4,9 @@
 
 已写入的规范：
 
-- `General/Foundation/色彩.md`
-- `General/Foundation/圆角.md`
-- `General/Foundation/字体.md`（字号系统）
+- `general/foundation/色彩.md`
+- `general/foundation/圆角.md`
+- `general/foundation/字体.md`（字号系统）
 - `component/导航类/navigation bar.md`
 - `component/操作类/fliter.md`
 
